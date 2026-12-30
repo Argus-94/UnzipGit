@@ -1,3 +1,13 @@
+## Описание · Опис · Description
+
+**Русский.** UnzipGit — Android-приложение для работы с GitHub: распаковка ZIP в репозиторий (локальный файл или архив уже в репозитории), список и поиск репозиториев, создание и удаление, двухпанельный файловый менеджер с редактором и подсветкой, релизы с загрузкой ассетов, GitHub Actions (workflow, запуски, логи, артефакты), токены и ключи на устройстве. Интерфейс на русском.
+
+**Українська.** UnzipGit — застосунок Android для роботи з GitHub: розпакування ZIP у репозиторій (локальний файл або архів уже в репозиторії), список і пошук репозиторіїв, створення та видалення, файловий менеджер із двома панелями та редактором із підсвічуванням, релізи із завантаженням ассетів, GitHub Actions (workflow, запуски, логи, артефакти), токени та ключі на пристрої. Інтерфейс російською.
+
+**English.** UnzipGit is an Android GitHub client: unpack ZIP archives into a repository (local file or an archive already in the repo), list/search/create/delete repositories, a two-panel file manager with a syntax-highlighting editor, releases with asset uploads, GitHub Actions (workflows, runs, logs, artifacts), and on-device tokens and keys. The interface is in Russian.
+
+---
+
 # UnzipGit
 
 Android-приложение для работы с GitHub: распаковка ZIP в репозиторий, файловый менеджер, релизы, Actions и токены. Интерфейс на русском.
